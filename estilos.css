@@ -14,7 +14,8 @@
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-body { margin: 0; background: var(--fondo); color: var(--tinta); font: 1rem/1.5 "Segoe UI", "Helvetica Neue", Roboto, sans-serif; }
+/* Navidad: para quitarla, borrar los dos url(...), el padding-top y los dos SVG. */
+body { margin: 0; padding-top: 1.75rem; background: url(luces-navidad.svg) repeat-x top, url(fondo-navidad.svg) var(--fondo); color: var(--tinta); font: 1rem/1.5 "Segoe UI", "Helvetica Neue", Roboto, sans-serif; }
 header, main, footer { max-width: 76rem; margin: 0 auto; padding: 1rem; }
 header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.5rem; padding-bottom: 0; }
 h1 { font-size: 1.5rem; margin: 0; letter-spacing: -.01em; }
