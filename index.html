@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Convierte el texto de un informe de laboratorio en un resumen para la ficha clínica, sin enviar datos.">
+  <title>Extractor de laboratorio</title>
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Extractor de laboratorio</h1>
+    <p>Herramienta de apoyo. Verifica los valores con el informe original.</p>
+  </header>
+
+  <main>
+    <noscript><p class="aviso">Esta página necesita JavaScript para leer el informe en tu navegador.</p></noscript>
+
+    <div class="trabajo">
+      <section aria-labelledby="t-entrada">
+        <h2 id="t-entrada"><label for="entrada">Informe copiado</label></h2>
+        <textarea id="entrada" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Copia el informe completo y pégalo aquí con Ctrl+V"></textarea>
+        <div class="botones">
+          <button type="button" id="pegar" class="principal">Pegar y extraer</button>
+          <button type="button" id="extraer">Extraer</button>
+          <button type="button" id="borrar">Borrar todo</button>
+        </div>
+      </section>
+
+      <section aria-labelledby="t-salida">
+        <h2 id="t-salida"><label for="salida">Resultado, puedes editarlo</label></h2>
+        <textarea id="salida" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Aquí aparece el resumen para la ficha"></textarea>
+        <div class="botones">
+          <button type="button" id="copiar" class="principal">Copiar resultado</button>
+        </div>
+      </section>
+    </div>
+
+    <p id="estado" role="status"></p>
+    <ul id="avisos" class="aviso" aria-label="Avisos" aria-live="polite" hidden></ul>
+
+    <section id="no-reconocidos" hidden>
+      <h2>No reconocidos</h2>
+      <p>Texto original de filas o secciones que no se clasifican. Revísalo y agrégalo solo si corresponde.</p>
+      <ul id="lista-no-reconocidos"></ul>
+    </section>
+
+    <details id="leidos" open hidden>
+      <summary>Valores leídos</summary>
+      <div id="tablas"></div>
+    </details>
+
+    <details id="faltantes" hidden>
+      <summary></summary>
+      <p></p>
+    </details>
+
+    <section aria-labelledby="t-examenes">
+      <h2 id="t-examenes">Exámenes que se incluyen</h2>
+      <div class="botones">
+        <button type="button" id="todos">Seleccionar todo</button>
+        <button type="button" id="ninguno">Limpiar selección</button>
+        <button type="button" id="restablecer">Restablecer selección</button>
+      </div>
+      <div id="grupos"></div>
+    </section>
+
+    <section aria-labelledby="t-formato">
+      <h2 id="t-formato">Formato</h2>
+      <div id="opciones">
+        <label>Hemoglobina <select data-opcion="etiquetaHb"><option>Hb</option><option>Hg</option></select></label>
+        <label>Leucocitos <select data-opcion="etiquetaLeucocitos"><option>Leu</option><option>GB</option><option>Leuco</option></select></label>
+        <label>Na, K y Cl <select data-opcion="electrolitos"><option value="separados">Separados</option><option value="ELP">ELP: 140/4/100</option><option value="Na/K/Cl">Na/K/Cl: 140/4/100</option></select></label>
+        <label><input type="checkbox" data-opcion="automatico"> Modo automático: extraer al pegar y al cambiar casillas</label>
+        <label><input type="checkbox" data-opcion="redondear"> Redondear (sin marcar: valores exactos)</label>
+        <label><input type="checkbox" data-opcion="fecha"> Incluir fecha</label>
+        <label><input type="checkbox" data-opcion="dosPuntos"> Dos puntos (Hb: 12.6)</label>
+        <label><input type="checkbox" data-opcion="mayusculas"> Etiquetas en mayúsculas</label>
+        <label><input type="checkbox" data-opcion="saltos"> Un grupo por línea</label>
+        <label><input type="checkbox" data-opcion="puntoMiles"> Punto de miles en leucocitos (9.200)</label>
+        <label><input type="checkbox" data-opcion="flechas"> Marcar alterados con ↑ y ↓</label>
+        <label><input type="checkbox" data-opcion="u2028"> Copiar con saltos U+2028 (si el HIS une las líneas)</label>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Privacidad</h2>
+    <p>El texto que pegas y el resultado se procesan solo en tu navegador. No se envían, no se guardan y desaparecen al cerrar o recargar la página. No hay cookies ni analítica. El navegador guarda únicamente tus casillas y opciones de formato.</p>
+    <p>El resultado que copias queda en el portapapeles de tu equipo. En un computador compartido, usa «Borrar todo» y copia otro texto al terminar.</p>
+    <p>La página se aloja en GitHub Pages; GitHub puede registrar la dirección IP de quien la visita, pero no recibe lo que pegas.</p>
+    <p>Adaptación web de la extensión <a href="https://github.com/Vectorvr10/Extractor-Laboratorio---Extensi-n" rel="noreferrer">Extractor de Laboratorio</a> de vectorvr10, con licencia MIT. No está respaldada por ninguna institución.</p>
+  </footer>
+</body>
+</html>
