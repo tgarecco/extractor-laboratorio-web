@@ -52,6 +52,16 @@ function gruposDe(filas, op, seleccion) {
       }
       continue;
     }
+    if (grupo === 'Cultivos') {
+      for (const ex of lista.filter((x) => seleccion[x.id])) {
+        const propias = filas.filter((f) => f.id === ex.id);
+        for (const valor of new Set(propias.map((f) => f.valor))) {
+          const frascos = new Set(propias.filter((f) => f.valor === valor).map((f) => f.muestra)).size;
+          salida.push(`${etiqueta(ex.etiqueta)} ${frascos > 1 ? `x${frascos} ` : ''}${valor}`);
+        }
+      }
+      continue;
+    }
     const partes = lista.flatMap((ex) => {
       if (ex.id === 'leu' && v('leu') && v('n')) return [`${simple(ex)[0]} (${etiqueta('N')} ${v('n')})`];
       if (ex.id === 'n' && v('leu')) return [];
@@ -65,7 +75,7 @@ function gruposDe(filas, op, seleccion) {
       }
       return simple(ex);
     });
-    if (partes.length) salida.push(partes.join(', '));
+    if (partes.length) salida.push((grupo === 'Orina completa' ? 'OC: ' : '') + partes.join(', '));
   }
   return salida;
 }

@@ -28,8 +28,8 @@ test('el resultado no contiene datos personales ni número de petición', () => 
   assert.doesNotMatch(JSON.stringify(extraer(ejemplo)), /APELLIDO|11111111|01\/01\/1950|PROFESIONAL|2603100001|2603080002/);
 });
 
-test('por defecto: todo marcado salvo el hemograma extendido', () => {
+test('por defecto: todo marcado salvo el hemograma extendido, los índices COI y parte de la orina', () => {
   const s = seleccionPorDefecto();
   assert.deepEqual(EXAMENES.filter((e) => e.grupo === 'Hemograma' && s[e.id]).map((e) => e.id), ['hb', 'hcto', 'leu', 'n', 'pq']);
-  assert.ok(EXAMENES.filter((e) => e.grupo !== 'Hemograma').every((e) => s[e.id]));
+  assert.deepEqual(EXAMENES.filter((e) => e.grupo !== 'Hemograma' && !s[e.id]).map((e) => e.id), ['vhccoi', 'hbsagcoi', 'ocolor', 'ouro', 'obili', 'oepi', 'omucus']);
 });

@@ -24,10 +24,18 @@ Cada petición sale en una línea, de la más antigua a la más reciente, con su
 |---|---|
 | Revisar: … | El examen está en el informe, pero su valor o su unidad no se pudo leer. No se informa. |
 | `K ¿3.1 o 6?` | El examen aparece con valores distintos en la misma petición. Elige tú. |
-| No reconocidos | Texto original de filas o secciones sin clasificar: orina, otros líquidos, cultivos, serología. |
+| No reconocidos | Texto original de filas o secciones sin clasificar: otros líquidos, química en orina, cultivos que no son claramente negativos, muestras rechazadas. |
 | Seleccionados que no están en el informe | Lista informativa. No se escriben en el resultado. |
 
 Con «Redondear» se aplican los decimales de `js/examenes.js`; sin marcar, sale el valor exacto del informe. Leucocitos y plaquetas siempre se pasan de miles a unidades. La coma decimal se escribe como punto.
+
+Lee los dos formatos del informe: el actual y el antiguo (mayúsculas, `h`/`i` para alto y bajo). Además de sangre y gases, resume:
+
+- **Orina completa** del formato antiguo, con el prefijo `OC:`.
+- **Serología**: VHC, HBsAg y QuantiFERON.
+- **Cultivos negativos**: `Hemocultivo x4 negativo a los 5 días`. Si un cultivo dice cualquier otra cosa, no se resume: sale en «Revisar» y su texto completo en «No reconocidos».
+
+Si el informe no trae la fecha de toma de muestra, usa la de recepción o la de solicitud y lo avisa.
 
 ## Privacidad
 
@@ -81,10 +89,10 @@ python3 -m http.server 8000
 
 ## Sin validar con informes reales
 
-- Valores críticos (`* *`) y resultados con `<` o `>`.
-- Orina, gases arteriales y otros líquidos.
-- Bilirrubina directa, GGT, amilasa, lipasa, magnesio, VHS, prealbúmina, LDL, HDL y reticulocitos: sus nombres vienen de la extensión original.
-- Orina completa, cultivos, panel viral y serología: se muestran en «No reconocidos», sin clasificar.
+- Gases arteriales y otros líquidos.
+- Orina completa y cultivos del formato actual, y cualquier cultivo positivo.
+- Amilasa, magnesio, VHS con resultado, prealbúmina, LDL, HDL y reticulocitos: sus nombres vienen de la extensión original.
+- VIH, sífilis y el resto de la serología: se muestran en «No reconocidos», sin clasificar.
 - Informes de otros laboratorios o copiados de otra forma.
 
 ## Licencia

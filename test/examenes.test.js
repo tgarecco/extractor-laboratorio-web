@@ -17,7 +17,7 @@ const CASOS = [
   ['chcm', 'g/dl', '33.6', 'CHCM 34', 'CHCM - Conc. Hb corpuscular media'],
   ['rdw', '%', '13.80', 'RDW 14', 'RDW'],
   ['rdwsd', 'fL', '44.10', 'RDW-SD 44.1', 'RDW-SD'],
-  ['vpm', 'fL', '10.20', 'VPM 10.2', 'Volumen plaquetario medio'],
+  ['vpm', 'fL', '10.20', 'VPM 10.2', 'Volumen plaquetario medio', 'MPV'],
   ['ret', '%', '1.6', 'Ret 2%', 'Reticulocitos'],
   ['l', '%', '12.00', 'L 12%', 'Linfocitos %'],
   ['mon', '%', '5.10', 'Mon 5.1%', 'Monocitos %'],
@@ -30,7 +30,7 @@ const CASOS = [
   ['basabs', K, '0.02', 'Bas abs 20', 'Basófilos'],
   ['pcr', 'mg/l', '48.00', 'PCR 48', 'Proteína C reactiva (CRP)', 'PROTEINA C REACTIVA'],
   ['proca', 'ng/ml', '0.90', 'Proca 0.9', 'Procalcitonina'],
-  ['vhs', 'mm/hr', '20', 'VHS 20', 'VHS', 'Velocidad de Sedimentación'],
+  ['vhs', 'mm/hr', '20', 'VHS 20', 'VHS', 'Velocidad de Sedimentación', 'Velocidad eritrosedimentación (VHS)'],
   ['crea', 'mg/dl', '1.15', 'Crea 1.15', 'Creatinina'],
   ['bun', 'mg/dl', '30.79', 'BUN 30.8', 'Nitrógeno ureico sangre (BUN)', 'NITROGENO UREICO (BUN)', 'NITROGENO UREICO'],
   ['urea', 'mg/dl', '47.95', 'Urea 48', 'Urea'],
@@ -44,10 +44,12 @@ const CASOS = [
   ['aur', 'mg/dl', '12.5', 'Á.Ur 12.5', 'Ácido úrico'],
   ['bt', 'mg/dl', '0.70', 'BT 0.7', 'Bilirrubina total'],
   ['bd', 'mg/dl', '0.25', 'BD 0.25', 'Bilirrubina directa'],
+  ['bi', 'mg/dl', '0.40', 'BI 0.4', 'Bilirrubina indirecta'],
   ['got', 'U/l', '41', 'GOT 41', 'Aspartato aminotransferasa (ASAT/GOT)', 'ASPARTATO AMINO TRANSFERASA (ASAT/GOT)', 'Transaminasa GOT/ASAT', 'GOT'],
   ['gpt', 'U/l', '38', 'GPT 38', 'Alanina aminotransferasa (ALAT/GPT)', 'Transaminasa GPT/ ALT', 'GPT'],
   ['fa', 'U/l', '120', 'FA 120', 'Fosfatasa alcalina', 'FOSFATASAS ALCALINAS'],
   ['ggt', 'U/l', '60', 'GGT 60', 'Gamma Glutamiltranspeptidasa', 'GAMAGLUTAMIL TRANSFERASA (GGT)'],
+  ['ldh', 'U/l', '231.00', 'LDH 231', 'Lactato deshidrogenasa', 'Lactato deshidrogenasa (LDH)', 'LDH'],
   ['amil', 'U/l', '70', 'Amil 70', 'Amilasa'],
   ['lip', 'U/l', '30', 'Lip 30', 'Lipasa'],
   ['prot', 'g/dl', '7.10', 'Prot 7.1', 'Proteínas totales', 'Proteínas'],
@@ -58,6 +60,12 @@ const CASOS = [
   ['ldl', 'mg/dl', '110', 'LDL 110', 'Colesterol LDL', 'LDL'],
   ['hdl', 'mg/dl', '45', 'HDL 45', 'Colesterol HDL', 'HDL'],
   ['tg', 'mg/dl', '150', 'TG 150', 'Triglicéridos'],
+  ['pth', 'pg/ml', '5.10', 'PTH 5.1', 'Paratohormona'],
+  ['iga', 'mg/dl', '95.00', 'IgA 95', 'Inmunoglobulina A (IGA)'],
+  ['igg', 'mg/dl', '890.00', 'IgG 890', 'Inmunoglobulina G (IGG)'],
+  ['igm', 'mg/dl', '52.30', 'IgM 52.3', 'Inmunoglobulina M (IGM)'],
+  ['ige', 'UI/mL', '3.20', 'IgE 3.2', 'Inmunoglobulina E total (IGE)'],
+  ['b2m', 'mg/l', '3.40', 'B2M 3.4', 'Beta 2 microglobulina'],
   ['inr', '', '1.08', 'INR 1.08', 'Índice Internacional Normalizado (INR)', 'INR'],
   ['tp', 'segundos', '14.2', 'TP 14.2s', 'Tiempo de Protrombina'],
   ['tppct', '%', '88', 'TP 88%', 'Tiempo protrombina (PT-TP)', '% TP'],
@@ -70,10 +78,14 @@ const CASOS = [
   ['beb', 'mmol/L', '-4.50', 'GSV: BEB -4.5', 'BEB'],
   ['sbc', 'mmol/L', '25.00', 'GSV: SBC 25', 'SBC'],
   ['sato2', '%', '70.20', 'GSV: SatO2 70.2', '% Saturación O2'],
+  ['vhccoi', 'COI', '0.052', 'VHC COI 0.052', 'ANTICUERPOS ANTI VIRUS HEPATITIS C (VHC) CUANTITATIVO'],
+  ['hbsagcoi', 'COI', '0.410', 'HBsAg COI 0.41', 'ANTIGENO DE SUPERFICIE VIRUS HEPATITIS B (VHB) CUANTITATIVO'],
+  ['qtf', 'UI/mL', '0.20', 'QTF-TB 0.2', 'QUANTIFERON TB'],
 ];
 
-test('hay un caso por cada examen del catálogo', () => {
-  assert.deepEqual(CASOS.map((c) => c[0]).sort(), EXAMENES.map((e) => e.id).sort());
+// Orina, cultivos y serología cualitativa se prueban en informes.test.js.
+test('hay un caso por cada examen numérico del catálogo', () => {
+  assert.deepEqual(CASOS.map((c) => c[0]).sort(), EXAMENES.filter((e) => e.unidad && !e.cualitativo).map((e) => e.id).sort());
 });
 
 for (const [id, unidad, valor, esperado, ...nombres] of CASOS) {
