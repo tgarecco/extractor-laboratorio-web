@@ -1,0 +1,356 @@
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+INFORME DE RESULTADOS
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUN : 11.111.111-1 Nº Petición : 00000001
+Sexo :FEMENINO Fecha/Hora de solicitud : 05/03/2025 09:25:33Fecha de Nacimiento : 01/01/1950
+Edad : 75 Años
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+TIPO DE MUESTRA CLEARANCE
+RECHAZO DESCRIPCION Muestra no llegó al laboratorio
+EXAMEN RECHAZADO CLEARANCE CREATININA
+USUARIO RECHAZO PROFESIONAL FICTICIO
+FECHA RECHAZO 05-03-2025 09:48:16
+NOTA
+CARGO A QUIEN REPORTA No Contesta
+NOMBRE A QUIEN SE REPORTA PROFESIONAL FICTICIO
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUN : 11.111.111-1 Nº Petición : 00000001
+Sexo :FEMENINO Fecha/Hora de solicitud : 05/03/2025 09:25:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha/Hora de T. muestra : 05/03/2025 09:25:00Procedencia :URGENCIA Fecha/Hora.Recepcion muestra : 05-03-2025 09:45:06Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 05/03/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+Unidad de
+Resultado Medida Referencia
+Intervalo de
+MétodoESTUDIOS DE SEROLOGIA
+MUESTRA PRIMARIA : SANGRE VENOSA
+ANTICUERPOS ANTI VIRUS HEPATITIS C
+(VHC) CUALITATIVO
+No Reactivo ECLIAANTICUERPOS ANTI VIRUS HEPATITIS C
+(VHC) CUANTITATIVO
+0.052 COI
+COI < 0.90 : No reactivoCOI = 0.90 hasta < 1.0 : IndeterminadoCOI >= 1.00 : ReactivoANTIGENO DE SUPERFICIE VIRUS
+HEPATITIS B (VHB)
+No Reactivo ECLIAANTIGENO DE SUPERFICIE VIRUS
+HEPATITIS B (VHB) CUANTITATIVO
+0.410 COI
+COI < 0.90 : No reactivoCOI = 0.90 hasta < 1.0 : IndeterminadoCOI >= 1.00 : Reactivo↓↑ = Fuera del Intervalo de Referencia
+VC = Valor crítico
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUN : 11.111.111-1 Nº Petición : 00000001
+Sexo :FEMENINO Fecha/Hora de solicitud : 05/03/2025 09:25:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha/Hora de T. muestra : 05/03/2025 09:25:00Procedencia :URGENCIA Fecha/Hora.Recepcion muestra : 05-03-2025 09:45:06Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 05/03/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS HEMATOLOGICOS
+HEMOGRAMA FORMULA DIFERENCIAL AUTOMATIZADA
+MUESTRA PRIMARIA : SANGRE VENOSA
+Resultado
+Unidad de
+Medida Referencia
+Intervalo de
+Método
+RECUENTO DE LEUCOCITOS h 150.20 10^3/uL 4.00 - 11.00 CITOMETRIA DE FLUJORECUENTO DE ERITROCITOS 4.05 10^6/uL 3.8 - 5.8 CITOMETRIA DE FLUJOHEMATOCRITO 36.50 % 35 - 47 CALCULADO HEMOGLOBINA i 11.20 g/dL 12.3 - 15.3 COLORIMETRICO HCM - Hb CORPUSCULAR MEDIA 27.10 pg 25 - 32 CALCULADO CHCM - CONC. Hb CORPUSCULAR MEDIA i 30.40 g/dL 32 - 36 CALCULADO VCM- VOLUMEN CORPUSCULAR MEDIO 90.10 fL 82 - 95 CALCULADO RDW h 14.90 % 11.50 - 14.50 CALCULADO RDW-SD 48.30 CALCULADO RECUENTO DE PLAQUETAS 310 10^3/uL 150 - 450 IMPEDANCIA MPV 10.40 fL 6.5 - 12 CALCULADO BASOFILOS % 0.00 % 0 - 1 CITOMETRIA DE FLUJO FLUORESCENTEEOSINOFILOS % 0.00 % 0 - 6 CITOMETRIA DE FLUJO FLUORESCENTENEUTROFILOS % i 6.00 % 37 - 72 CITOMETRIA DE FLUJO FLUORESCENTELINFOCITOS % h 92.00 % 20 - 70 CITOMETRIA DE FLUJO FLUORESCENTEMONOCITOS % 2.00 % 0 - 14 CITOMETRIA DE FLUJO FLUORESCENTEBASOFILOS i 0.00 10^3/uL 0.11 - 0.19 CITOMETRIA DE FLUJO FLUORESCENTEEOSINOFILOS 0.00 10^3/uL 0 - 0.4 CITOMETRIA DE FLUJO FLUORESCENTENEUTROFILOS **** 10^3/uL 1.5 - 7 CITOMETRIA DE FLUJO FLUORESCENTELINFOCITOS **** 10^3/uL 1 - 3.7 CITOMETRIA DE FLUJO FLUORESCENTEMONOCITOS **** 10^3/uL 0 - 0.7 CITOMETRIA DE FLUJO FLUORESCENTE↓↑ = Fuera del Intervalo de Referencia
+VC = Valor crítico
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUN : 11.111.111-1 Nº Petición : 00000001
+Sexo :FEMENINO Fecha/Hora de solicitud : 05/03/2025 09:25:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha/Hora de T. muestra : 05/03/2025 09:25:00Procedencia :URGENCIA Fecha/Hora.Recepcion muestra : 05-03-2025 09:45:06Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 05/03/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS QUIMICOS
+Resultado
+Unidad de
+Medida Referencia
+Intervalo de
+Método
+MUESTRA PRIMARIA : SANGRE VENOSA
+ACIDO URICO i 2.10 mg/dL 2.60 - 6.00 URICASA CALCIO h 10.30 mg/dL 8.60 - 10.00 NM-BAPTA ELECTROLITO SODIO 140.60 mEq/L 135.00 - 145.00 POTENCIOMETRÍA INDIRECTA (ISE)
+ELECTROLITO POTASIO 4.22 mEq/L 3.50 - 5.00 POTENCIOMETRÍA INDIRECTA (ISE)
+ELECTROLITO CLORO 104.00 mEq/L 98 - 107 POTENCIOMETRÍA INDIRECTA (ISE)
+FOSFORO SERICO 3.10 mg/dL 2.50 - 5.00 FOSFOMOLIBDATO-UV PROTEINA C REACTIVA (CRP) <0.6 mg/L 0 - 5 INMUNOTURBIDIMETRIA UREA 30.20 mg/dL 16.60 - 48.50 UV CINÉTICO
+NITROGENO UREICO (BUN) 14.1 mg% 6.00 - 22.00 TEST CALCULADO
+↓↑ = Fuera del Intervalo de Referencia
+VC = Valor crítico
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUN : 11.111.111-1 Nº Petición : 00000001
+Sexo :FEMENINO Fecha/Hora de solicitud : 05/03/2025 09:25:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha/Hora de T. muestra : 05/03/2025 09:25:00Procedencia :URGENCIA Fecha/Hora.Recepcion muestra : 05-03-2025 09:45:06Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 05/03/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS QUIMICOS
+Resultado
+Unidad de
+Medida Referencia
+Intervalo de
+Método
+MUESTRA PRIMARIA : SANGRE VENOSA
+CREATININA 0.62 mg/dL 0.5 - 0.9 JAFFÉ CINÉTICO
+VFG 101.4 mL/min TEST CALCULADO
+↓↑ = Fuera del Intervalo de Referencia
+VC = Valor crítico
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUN : 11.111.111-1 Nº Petición : 00000001
+Sexo :FEMENINO Fecha/Hora de solicitud : 05/03/2025 09:25:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha/Hora de T. muestra : 05/03/2025 09:25:00Procedencia :URGENCIA Fecha/Hora.Recepcion muestra : 05-03-2025 09:45:06Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 05/03/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+Unidad de
+Resultado Medida Referencia
+Intervalo de Resultado
+Anterior MétodoESTUDIOS DE CELULAS
+MUESTRA PRIMARIA : SANGRE VENOSA
+QUANTIFERON TB SANGRE
+QUANTIFERON TB < 0.35 UI/mL ELISA SANDWICHINTERPRETACION
+Negativo < 0.35
+Positivo > 0.35
+Tecnología : QIAGEN
+↓↑ = Fuera del Intervalo de Referencia
+VC = Valor crítico
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUN : 11.111.111-1 Nº Petición : 00000002
+Sexo :FEMENINO Fecha/Hora de solicitud : 20/04/2025 22:19:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha/Hora de T. muestra : 20/04/2025 22:19:00Procedencia :URGENCIA Fecha/Hora.Recepcion muestra : 20-04-2025 23:36:29Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 21/04/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS DE COAGULACION
+Resultado
+Unidad de
+Medida Referencia
+Intervalo de
+Método
+MUESTRA PRIMARIA : SANGRE VENOSA
+TIEMPO PROTROMBINA (PT-INR) SANGRE
+TIEMPO DE PROTROMBINA h 18.50 Segundos 12.80 - 17.40 COAGULOMETRICO
+INR h 1.45 0.80 - 1.20 CALCULADO % TP i 61.00 % 70.00 - 100.00 COAGULOMETRICO TIEMPO DE TROMBOPLASTINA PARCIAL 26.30 - 40.30
+ACTIVADO
+i 25.10 Segundos COAGULOMETRICO
+↓↑ = Fuera del Intervalo de Referencia
+VC = Valor crítico
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUN : 11.111.111-1 Nº Petición : 00000002
+Sexo :FEMENINO Fecha/Hora de solicitud : 20/04/2025 22:19:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha/Hora de T. muestra : 20/04/2025 22:19:00Procedencia :URGENCIA Fecha/Hora.Recepcion muestra : 20-04-2025 23:36:29Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 21/04/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS QUIMICOS
+Resultado
+Unidad de
+Medida Referencia
+Intervalo de
+Método
+MUESTRA PRIMARIA : SANGRE VENOSA
+ACIDO URICO 5.40 mg/dL 2.60 - 6.00 URICASA ALBUMINA 3.60 g/dL 3.40 - 4.80 VERDE BROMOCRESOL BILIRRUBINA DIRECTA h 0.35 mg/dL 0 - 0.3 COLORIMETRICO DIAZO BILIRRUBINA INDIRECTA 0.40 mg/dL 0.00 - 0.80 ECLIA BILIRRUBINA TOTAL 0.75 mg/dL 0.00 - 1.00 COLORIMETRICO DIAZO CALCIO 9.10 mg/dL 8.60 - 10.00 NM-BAPTA CREATININA h 1.10 mg/dL 0.5 - 0.9 JAFFÉ CINÉTICO
+VFG 52.0 mL/min TEST CALCULADO ELECTROLITO SODIO i 130.10 mEq/L 135.00 - 145.00 POTENCIOMETRÍA INDIRECTA (ISE)
+FOSFATASAS ALCALINAS h 176.00 U/L 34.00 - 104.00 P-NITROFENIL FOSFATO (TAMPÓN TRIS)
+GAMAGLUTAMIL TRANSFERASA (GGT) h 61.20 U/L 5 - 36 G-GLUTAMIL-CARBOXI-NITROANILIDA LIPASA 31.50 U/L 13.00 - 60.00 ENZIMÁTICO COLORIMÉTRICO
+PROTEINA C REACTIVA (CRP) h 150.00 mg/L 0 - 5 INMUNOTURBIDIMETRIA ALANINA AMINO TRANSFERASA 0.00 - 35.00
+(ALAT/GPT)
+29.40 U/L I.F.C.C/ CON PIRIDOXAL FOSFATO (TAMPON TRIS)
+ASPARTATO AMINO TRANSFERASA 0.00 - 35.00
+(ASAT/GOT)
+h 47.30 U/L I.F.C.C/ CON PIRIDOXAL FOSFATO (TAMPON TRIS)
+UREA h 60.10 mg/dL 16.60 - 48.50 UV CINÉTICO
+↓↑ = Fuera del Intervalo de Referencia
+VC = Valor crítico
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUN : 11.111.111-1 Nº Petición : 00000002
+Sexo :FEMENINO Fecha/Hora de solicitud : 20/04/2025 22:19:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha/Hora de T. muestra : 20/04/2025 22:19:00Procedencia :URGENCIA Fecha/Hora.Recepcion muestra : 20-04-2025 23:36:29Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 21/04/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS HEMATOLOGICOS
+HEMOGRAMA FORMULA DIFERENCIAL AUTOMATIZADA
+MUESTRA PRIMARIA : SANGRE VENOSA
+Resultado
+Unidad de
+Medida Referencia
+Intervalo de
+Método
+RECUENTO DE LEUCOCITOS i 2.10 10^3/uL 4.00 - 11.00 CITOMETRIA DE FLUJORECUENTO DE ERITROCITOS 3.80 10^6/uL 3.8 - 5.8 CITOMETRIA DE FLUJOHEMATOCRITO i 31.20 % 35 - 47 CALCULADO HEMOGLOBINA i 10.40 g/dL 12.3 - 15.3 COLORIMETRICO HCM - Hb CORPUSCULAR MEDIA 27.30 pg 25 - 32 CALCULADO CHCM - CONC. Hb CORPUSCULAR MEDIA 33.40 g/dL 32 - 36 CALCULADO VCM- VOLUMEN CORPUSCULAR MEDIO 82.10 fL 82 - 95 CALCULADO RDW h 16.20 % 11.50 - 14.50 CALCULADO RDW-SD 50.10 CALCULADO RECUENTO DE PLAQUETAS i 98 10^3/uL 150 - 450 IMPEDANCIA MPV 11.30 fL 6.5 - 12 CALCULADO BASOFILOS % 0.50 % 0 - 1 CITOMETRIA DE FLUJO FLUORESCENTEEOSINOFILOS % 0.20 % 0 - 6 CITOMETRIA DE FLUJO FLUORESCENTENEUTROFILOS % i 30.10 % 37 - 72 CITOMETRIA DE FLUJO FLUORESCENTELINFOCITOS % 50.20 % 20 - 70 CITOMETRIA DE FLUJO FLUORESCENTEMONOCITOS % h 19.00 % 0 - 14 CITOMETRIA DE FLUJO FLUORESCENTEBASOFILOS i 0.01 10^3/uL 0.11 - 0.19 CITOMETRIA DE FLUJO FLUORESCENTEEOSINOFILOS 0.00 10^3/uL 0 - 0.4 CITOMETRIA DE FLUJO FLUORESCENTENEUTROFILOS i 0.63 10^3/uL 1.5 - 7 CITOMETRIA DE FLUJO FLUORESCENTELINFOCITOS 1.05 10^3/uL 1 - 3.7 CITOMETRIA DE FLUJO FLUORESCENTEMONOCITOS 0.40 10^3/uL 0 - 0.7 CITOMETRIA DE FLUJO FLUORESCENTE↓↑ = Fuera del Intervalo de Referencia
+VC = Valor crítico
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUN : 11.111.111-1 Nº Petición : 00000002
+Sexo :FEMENINO Fecha/Hora de solicitud : 20/04/2025 22:19:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha/Hora de T. muestra : 20/04/2025 22:19:00Procedencia :URGENCIA Fecha/Hora.Recepcion muestra : 20-04-2025 23:36:29Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 21/04/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS QUIMICOS
+Resultado
+Unidad de
+Medida Referencia
+Intervalo de
+Método
+MUESTRA PRIMARIA : SANGRE VENOSA
+PROCALCITONINA h 1.45 ng/mL 0 - 0.5 ECLIA
+↓↑ = Fuera del Intervalo de Referencia
+VC = Valor crítico
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUT : 11.111.111-1 Nº Petición : 00000002
+Sexo :FEMENINO Fecha/Hora de solicitud : 20/04/2025 22:19:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha/Hora de T. muestra : 20/04/2025 22:19:00Procedencia :URGENCIA Fecha/Hora.Recepcion muestra : 20-04-2025 23:36:29Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 21/04/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS DE UROANALISIS
+ORINA COMPLETA (2° CHORRO)
+Resultado Medida
+Unidad de Intervalo de
+Referencia
+FISICO - QUIMICO
+COLOR Amarillo Amarillo
+ASPECTO Ligeramente turbio Claro
+GRAVEDAD ESPECIFICA 1.015 1.015 - 1.025
+PH <=5.0 4.8 - 7.4
+LEUCOCITOS Negativo /uL Negativo
+NITRITOS Negativo Negativo
+PROTEINAS 30 mg/dL Negativo
+GLUCOSA Negativo mg/dL Negativo
+CETONAS Negativo mg/dL Negativo
+UROBILINOGENO 0.20 mg/dL Negativo
+BILIRRUBINA Negativo mg/dL Negativo
+HEMOGLOBINA 80.00 /uL Negativo
+EXAMEN MICROSCOPICO
+LEUCOCITOS (WBC) 0-5 /CAMPO 0 - 5
+PLACAS PUS No se observa
+ERITROCITOS (RBC) 3-5 /CAMPO 0 - 3
+BACTERIAS Escasas /CAMPO No se observa
+CELULAS EPITELIALES Escasas /CAMPO No se observa
+CILINDROS HIALINOS Escasos
+MUCUS Escaso /CAMPO No se observa
+CRISTALES No se observa /CAMPO No se observa
+Tipo Muestra : ORINA 2° CHORRO
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUT : 11.111.111-1 Nº Peticiòn : 00000002
+Sexo :FEMENINO Fecha/Hora de solicitud : 20/04/2025 22:19:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha /Hora de T. muestra : 20/04/2025 22:19:00Procedencia :URGENCIA Fecha/Hora.Recepcion mu : 20-04-2025 23:36:29Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 21/04/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS DE MICROBIOLOGIA
+UROCULTIVO ORINA 2° CHORRO
+Tipo Muestra : ORINA 2° CHORRO
+UROCULTIVO ORINA 2° Negativo a las 24 horas de incubación
+CHORRO
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUT : 11.111.111-1 Nº Peticiòn : 00000002
+Sexo :FEMENINO Fecha/Hora de solicitud : 20/04/2025 22:19:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha /Hora de T. muestra : 20/04/2025 22:19:00Procedencia :URGENCIA Fecha/Hora.Recepcion mu : 20-04-2025 23:36:29Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 21/04/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS DE MICROBIOLOGIA
+HEMOCULTIVO AEROBICO PERIFERICO III
+Tipo Muestra : SANGRE PERIFERICO III
+HEMOCULTIVO AEROBICO Negativo a los 5 días de incubación
+PERIFERICO III
+VOLUMEN 9,0 ml
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUT : 11.111.111-1 Nº Peticiòn : 00000002
+Sexo :FEMENINO Fecha/Hora de solicitud : 20/04/2025 22:19:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha /Hora de T. muestra : 20/04/2025 22:19:00Procedencia :URGENCIA Fecha/Hora.Recepcion mu : 20-04-2025 23:36:29Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 21/04/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS DE MICROBIOLOGIA
+HEMOCULTIVO AEROBICO PERIFERICO IV
+Tipo Muestra : SANGRE PERIFERICO IV
+HEMOCULTIVO AEROBICO Negativo a los 5 días de incubación
+PERIFERICO IV
+VOLUMEN 11,0 ml
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
+INFORME DE RESULTADOS
+LABORATORIO CLÍNICO
+HOSPITAL FICTICIO
+Calle Ficticia #115, Teléfono: 45 2 000000
+Nombre : NOMBRE FICTICIO APELLIDO EJEMPLO
+RUT : 11.111.111-1 Nº Peticiòn : 00000002
+Sexo :FEMENINO Fecha/Hora de solicitud : 20/04/2025 22:19:00Fecha de Nacimiento : 01/01/1950 U. toma de muestra : UTM SERV.ORIGENEdad : 75 Años Fecha /Hora de T. muestra : 20/04/2025 22:19:00Procedencia :URGENCIA Fecha/Hora.Recepcion mu : 20-04-2025 23:36:29Servicio :0001: SERVICIO FICTICIO Fecha impresión informe : 21/04/2025
+Prof. Solicitante :22222222-2 PROFESIONAL FICTICIO
+Institución de solicitud :HOSPITAL FICTICIO
+ESTUDIOS DE MICROBIOLOGIA
+HEMOCULTIVO ANAEROBICO PERIFERICO I
+Tipo Muestra : SANGRE PERIFERICO I
+HEMOCULTIVO Negativo a los 5 días de incubación
+ANAEROBICO PERIFERICO
+I
+VOLUMEN 13,0 ml
+Responsable : TM. PROFESIONAL FICTICIO Director Técnico : TM. PROFESIONAL FICTICIOFecha y hora validación 05/03/2025 12:45:49
+El resultado de este (os) examen (es) no constituye diagnóstico. Consulte a su profesional tratante.
+Página 1 de 1
